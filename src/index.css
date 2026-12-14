@@ -1,11 +1,67 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Brand & Paper palette */
+  --color-brand-primary: #2b6692;
+  --color-brand-dark: #1d6396;
+  --color-brand-hero: #005d90;
+  --color-brand-ocean: #0077b6;
+  --color-brand-sky: #00a8e8;
+  --color-brand-teal: #00677d;
+  --color-brand-grad-start: #005482;
+  --color-brand-grad-mid: #006ca5;
+  --color-brand-grad-end: #068fc4;
+  --color-brand-text-start: #0071ae;
+  --color-brand-text-mid: #0089c8;
+  --color-brand-text-end: #00a8e8;
+
+  /* Surfaces */
+  --color-surface-page: #f3f4f8;
+  --color-surface-card: #f8f9fc;
+  --color-surface-main: #fcf8fb;
+  --color-surface-subtle: #f6f3f5;
+  --color-surface-pill: #eae7ea;
+  --color-surface-media: #f0edef;
+
+  /* Ink */
+  --color-ink-strong: #090d16;
+  --color-ink-title: #1b1b1d;
+  --color-ink-body: #404850;
+  --color-ink-muted: #4b5563;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@utility bg-brand-gradient {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-brand-grad-start) 0%,
+    var(--color-brand-grad-mid) 50%,
+    var(--color-brand-grad-end) 100%
+  );
+}
+
+@utility text-brand-gradient {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-brand-text-start) 0%,
+    var(--color-brand-text-mid) 50%,
+    var(--color-brand-text-end) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 /* Cor de fundo suave da página para destacar as barras arredondadas */
 body {
-  background-color: #f3f4f8;
+  background-color: var(--color-surface-page);
   margin: 0;
-  font-family:
-    system-ui,
-    -apple-system,
-    sans-serif;
+  font-family: var(--font-sans);
 }

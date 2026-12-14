@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local planning and documentation (excluded from commits)
+openspec/
+docs/HOMEPAGE.md
+/docs/

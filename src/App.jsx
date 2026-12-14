@@ -1,7 +1,7 @@
 // src/App.jsx
 import { Routes, Route } from "react-router-dom";
 import { Header } from "./components/common/Header";
-import { Navbar } from "./components/common/Navbar";
+import { Navbar } from "./components/common/NavBar";
 import { Footer } from "./components/common/Footer";
 
 import { HomePage } from "./pages/HomePage";
