@@ -1,8 +1,14 @@
 // Dados estáticos da Home Page da COINTE.
-// Para substituir os placeholders por imagens reais em alta qualidade:
-// 1. Salve os arquivos em src/assets/home/banners/ ou src/assets/home/news/
-// 2. Importe o arquivo aqui (ex: import bannerMissao from "../assets/home/banners/banner-missao.webp")
-// 3. Troque `imageSrc: null` pela variável importada
+// Para substituir os placeholders restantes (ex.: notícias) por imagens reais:
+// 1. Salve os arquivos em src/assets/home/news/
+// 2. Importe o arquivo aqui e troque `imageSrc: null` pela variável importada.
+
+import bannerMissao from "../assets/home/banners/banner-missao.png";
+import bannerMissaoMobile from "../assets/home/banners/banner-missao-mobile.png";
+import bannerVisao from "../assets/home/banners/banner-visao.png";
+import bannerVisaoMobile from "../assets/home/banners/banner-visao-mobile.png";
+import bannerValores from "../assets/home/banners/banner-valores.png";
+import bannerValoresMobile from "../assets/home/banners/banner-valores-mobile.png";
 
 export const HERO_CONTENT = {
   titleStart: "Inovação que molda o",
@@ -24,29 +30,32 @@ export const HERO_BANNERS = [
   {
     id: "banner-missao",
     title: "Missão COINTE",
-    imageSrc: null,
-    imageName: "banner-missao.webp",
-    expectedPath: "src/assets/home/banners/banner-missao.webp",
+    imageSrc: bannerMissao,
+    mobileImageSrc: bannerMissaoMobile,
+    imageName: "banner-missao.png",
+    expectedPath: "src/assets/home/banners/banner-missao.png",
     imageAlt:
-      "Banner institucional com a missão da COINTE para a educação básica do Rio Grande do Norte",
+      "Missão COINTE: Fortalecer a educação básica pública do RN, apoiando o trabalho pedagógico dos professores por meio do uso de tecnologias educacionais, formando cidadãos críticos, criativos, éticos e responsáveis.",
   },
   {
-    id: "banner-destaque-2",
-    title: "Banner Destaque 2",
-    imageSrc: null,
-    imageName: "banner-destaque-2.webp",
-    expectedPath: "src/assets/home/banners/banner-destaque-2.webp",
+    id: "banner-visao",
+    title: "Visão COINTE",
+    imageSrc: bannerVisao,
+    mobileImageSrc: bannerVisaoMobile,
+    imageName: "banner-visao.png",
+    expectedPath: "src/assets/home/banners/banner-visao.png",
     imageAlt:
-      "Segundo banner institucional de projetos e tecnologias educacionais da COINTE",
+      "Visão COINTE: Ser referência em formação continuada, com excelência no atendimento às escolas e foco na inovação educacional por meio da tecnologia.",
   },
   {
-    id: "banner-destaque-3",
-    title: "Banner Destaque 3",
-    imageSrc: null,
-    imageName: "banner-destaque-3.webp",
-    expectedPath: "src/assets/home/banners/banner-destaque-3.webp",
+    id: "banner-valores",
+    title: "Valores COINTE",
+    imageSrc: bannerValores,
+    mobileImageSrc: bannerValoresMobile,
+    imageName: "banner-valores.png",
+    expectedPath: "src/assets/home/banners/banner-valores.png",
     imageAlt:
-      "Terceiro banner institucional sobre o ecossistema de inovação da COINTE",
+      "Valores COINTE: Inovação, Parceria e Excelência, promovendo soluções criativas, trabalho colaborativo e qualidade nas ações educativas em benefício dos estudantes.",
   },
 ];
 

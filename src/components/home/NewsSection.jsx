@@ -20,7 +20,7 @@ export function NewsSection() {
 
       <h2
         id="news-heading"
-        className="text-3xl leading-tight font-bold tracking-[-0.56px] text-ink-title sm:text-[40px] sm:leading-9"
+        className="text-3xl leading-tight font-extrabold tracking-[-0.56px] text-ink-title sm:text-[40px] sm:leading-9"
       >
         {HOME_NEWS_SECTION.title}
       </h2>

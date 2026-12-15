@@ -4,6 +4,8 @@
  */
 export function ImagePlaceholder({
   src,
+  mobileSrc,
+  mobileMedia = "(max-width: 767px)",
   alt,
   fileName,
   expectedPath,
@@ -11,12 +13,25 @@ export function ImagePlaceholder({
   hint,
   className = "",
   imgClassName = "h-full w-full object-cover",
+  loading = "lazy",
   children,
 }) {
   if (src) {
     return (
       <div className={`relative overflow-hidden ${className}`}>
-        <img src={src} alt={alt} className={imgClassName} loading="lazy" />
+        {mobileSrc ? (
+          <picture className="block h-full w-full">
+            <source media={mobileMedia} srcSet={mobileSrc} />
+            <img
+              src={src}
+              alt={alt}
+              className={imgClassName}
+              loading={loading}
+            />
+          </picture>
+        ) : (
+          <img src={src} alt={alt} className={imgClassName} loading={loading} />
+        )}
         {children}
       </div>
     );

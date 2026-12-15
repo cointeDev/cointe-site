@@ -24,7 +24,7 @@ export function AboutSection() {
           </p>
           <h2
             id="about-heading"
-            className="mt-1 text-3xl leading-tight font-bold tracking-[-0.56px] text-ink-title sm:text-[40px] sm:leading-9"
+            className="mt-1 text-3xl leading-tight font-extrabold tracking-[-0.56px] text-ink-title sm:text-[40px] sm:leading-9"
           >
             {ABOUT_CONTENT.title}
           </h2>
